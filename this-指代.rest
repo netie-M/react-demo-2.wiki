@@ -2,17 +2,17 @@
  class UserArch extends React.Component {
    constructor(props){
    super(props);
-   //缺少此语句,handleClick会在首次render之前即会调用,而不是期望的按钮点击后
+   ==缺少此语句,handleClick会在首次render之前即会调用,而不是期望的按钮点击后==
    this.handleSearchClick = this.handleSearchClick.bind(this);
  }
  handleSearchClick(){}
-
+}
  2.
  class UserArch extends React.Component {
    constructor(props){
      super(props);
    }
- handleSearchClick = () => {
+ handleSearchClick = () => {}
 
  }
 
@@ -22,3 +22,4 @@
     super(props);
    }
  handleSearchClick(){}.bind(this);
+}
