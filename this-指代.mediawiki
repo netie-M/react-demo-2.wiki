@@ -8,6 +8,7 @@
    handleSearchClick(){
    }
  }
+
  2.
  class UserArch extends React.Component {
    constructor(props){
