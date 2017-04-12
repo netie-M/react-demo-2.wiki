@@ -1,5 +1,5 @@
  使用 react-scripts 时 必须遵守以下目录结构
- --项目名<br/>
+ --项目名
  ----public<br/>
  ------index.html<br/>
  ----src<br/>
