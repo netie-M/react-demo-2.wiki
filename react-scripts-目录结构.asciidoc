@@ -1,7 +1,8 @@
  使用 react-scripts 时 必须遵守以下目录结构
  --项目名
- ----public<br/>
- ------index.html<br/>
- ----src<br/>
- ------index.js<br/>
- ----package.json<br/>
+ ----public
+ ------index.html
+ ----src
+ ------index.js
+ ----package.json
+<br/>
