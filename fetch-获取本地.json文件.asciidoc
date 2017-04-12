@@ -1,0 +1,4 @@
+fetch 获取本地.json文件时, 当前地址为index所在目录
+==例:
+==fetch('./UserArchList.json') 则UserArchList.json必须与index.html在同一目录下
+
