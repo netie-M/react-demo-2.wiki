@@ -5,8 +5,7 @@
  // ES6
  var selected = allJobs.filter(job => job.isSelected());
 
- ES6中的规则是，紧随箭头的{被解析为块的开始，而不是对象的开始;
-job => {}这段代码就被解析为没有任何行为并返回undefined的箭头函数
+ ES6中的规则是，紧随箭头的{被解析为块的开始，而不是对象的开始;\\job => {}这段代码就被解析为没有任何行为并返回undefined的箭头函数
 
  箭头函数没有它自己的this值，箭头函数内的this值继承自外围作用域。
 1. 临时变量self用来将外部的this值导入内部函数。
