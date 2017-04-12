@@ -1,6 +1,4 @@
-Welcome to the react-demo-2 wiki!
 
-1. 父组件传值个子组件state
 子组件:
 constructor(props){
   super(props);
