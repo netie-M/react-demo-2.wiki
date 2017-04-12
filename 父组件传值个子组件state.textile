@@ -1,6 +1,6 @@
 
 子组件:
-<code>
+
 constructor(props){
   super(props);
   this.state = {showModal:props.showModal}
@@ -9,4 +9,4 @@ constructor(props){
  componentWillReceiveProps(nextProps) {
    this.setState({showModal: nextProps.showModal});
  }
-</code>
+
